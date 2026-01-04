@@ -20,5 +20,5 @@ This part is to clean and preprocess the raw data fetched in the previous step. 
 This part contains functions for data analysis. With read_data() function, this file loads the data from clean_data.py 
 then runs the other functions: descriptive statistics, correlation analysis, volatility calculation, and rolling averages.
 
-- Part 4: Visualizing the Result
+- Part 4: Visualizing the Result<br>
 This part generates and saves visualizations (histograms, correlation heatmaps, volatility plots, etc.) based on the computation from analyze_data.py then saves them as files in the specified formats (png) inside a directory named results.
